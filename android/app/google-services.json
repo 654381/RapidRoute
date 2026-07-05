@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "124527393953",
+    "project_id": "rapid-route-5bf57-a0c05",
+    "storage_bucket": "rapid-route-5bf57-a0c05.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:124527393953:android:132aa52982e5c7fb25c4e0",
+        "android_client_info": {
+          "package_name": "com.example.project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0ALmRMdZanhmq4Ydyxb_NgBFclUxrsdc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:124527393953:android:9b24bcda73e5e63e25c4e0",
+        "android_client_info": {
+          "package_name": "com.example.rapid_route"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0ALmRMdZanhmq4Ydyxb_NgBFclUxrsdc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
